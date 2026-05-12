@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZenSpace Event Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="loader" aria-live="polite">
+    <img src="zenspace-logo.png" alt="" class="loader-logo">
+    <div class="loader-track"><span id="loader-bar"></span></div>
+    <div id="loader-percent">0%</div>
+  </div>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="logo" href="#top" aria-label="ZenSpace home">
+        <img src="zenspace-logo.png" alt="ZenSpace">
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <nav aria-label="Primary">
+        <a href="#products">Products</a>
+        <a href="#built-for">Built For</a>
+        <a href="#partnerships">Partnerships</a>
+        <a href="#branding">Branding</a>
+        <a href="#results">Results</a>
+        <a href="#process">Process</a>
+        <a class="nav-cta" href="#quote">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-section">
+      <div class="hero-bg" aria-hidden="true">
+        <canvas id="hero-canvas" data-sequence="studio"></canvas>
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <span class="eyebrow">On-demand tech-enabled workspace. Anytime. Anyplace.</span>
+        <h1>Soundproof event pod rental for trade shows, conferences and corporate events.</h1>
+        <p>Branded smart meeting pods and booking software by ZenSpace Event Solutions create calm, private, measurable spaces on busy event floors.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#products">Explore solutions</a>
+          <a class="secondary-button" href="#quote">Contact us</a>
+        </div>
+      </div>
+      <div class="hero-proof reveal">
+        <span>250+ events delivered</span>
+        <span>15+ smart features</span>
+        <span>93%+ IMEX utilization</span>
+      </div>
+    </section>
+
+
+
+    <section id="products" class="section products-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">What We Offer</span>
+        <h2>Smart pods and booking software delivered as one event solution.</h2>
+      </div>
+      <div class="product-grid">
+        <article class="product-card feature-card reveal">
+          <div class="card-visual">
+            <img src="assets/pod-interior.png" alt="ZenSpace Pod Interior" class="card-img">
+          </div>
+          <div class="card-content">
+            <div>
+              <span class="card-label">Core product</span>
+              <h3>Pods for Events</h3>
+              <p>Smart, soundproof meeting pods for private meetings, focused work, sponsor activations and high-quality attendee experiences.</p>
+            </div>
+            <ul>
+              <li>1, 2, 4 and 6-seater pod options</li>
+              <li>UL-certified, mobile and comfortable</li>
+              <li>Lighting, power, air circulation and privacy</li>
+            </ul>
+          </div>
+        </article>
+        <article class="product-card feature-card reveal">
+          <div class="card-visual">
+            <img src="assets/booking-software.png" alt="ZenSpace Booking Software" class="card-img">
+          </div>
+          <div class="card-content">
+            <div>
+              <span class="card-label">Software layer</span>
+              <h3>Booking Software</h3>
+              <p>Simple booking, access and monetization without extra staff, with branded pages, QR codes and room displays.</p>
+            </div>
+            <ul>
+              <li>Self-serve bookings for attendees</li>
+              <li>Paid or free reservation flows</li>
+              <li>Usage data and post-event reporting</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="scroll-showcase" id="experience">
+      <div class="showcase-sticky">
+        <canvas id="studio-canvas" data-sequence="studio"></canvas>
+        <div class="showcase-overlay" aria-hidden="true"></div>
+
+        <div class="prob-overlay-col prob-overlay-left">
+          <div class="prob-item" data-side="left">
+            <div class="prob-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="18" cy="8" r="3" opacity=".5"/><path d="M21 20c0-2.5-1.5-4.5-4-5.2" opacity=".5"/></svg>
+            </div>
+            <div class="prob-text">
+              <strong>Information Overload</strong>
+              <p>Attendees overwhelmed by the pace, noise and competing priorities on a busy event floor.</p>
+            </div>
+          </div>
+          <div class="prob-item" data-side="left">
+            <div class="prob-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+            </div>
+            <div class="prob-text">
+              <strong>Wasted Time in Transitions</strong>
+              <p>Finding a private space means leaving the action and losing momentum.</p>
+            </div>
+          </div>
+          <div class="prob-item" data-side="left">
+            <div class="prob-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 2.8-1.6 5.3-4 6.6V17H9v-1.4A7 7 0 0 1 12 2z"/><path d="M9 17h6M10 21h4"/></svg>
+            </div>
+            <div class="prob-text">
+              <strong>Mental Fatigue &amp; Burnout</strong>
+              <p>No calm space to reset drains focus and costs high-value opportunities.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="prob-overlay-col prob-overlay-right">
+          <div class="prob-item" data-side="right">
+            <div class="prob-text">
+              <strong>Constant Context Switching</strong>
+              <p>Open spaces break every meaningful meeting, demo or sponsor conversation.</p>
+            </div>
+            <div class="prob-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/></svg>
+            </div>
+          </div>
+          <div class="prob-item" data-side="right">
+            <div class="prob-text">
+              <strong>Too Many Distractions</strong>
+              <p>Open event floors make it impossible to focus or have a meaningful private discussion.</p>
+            </div>
+            <div class="prob-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+            </div>
+          </div>
+          <div class="prob-item" data-side="right">
+            <div class="prob-text">
+              <strong>Low Energy &amp; Productivity</strong>
+              <p>Without anywhere quiet to recharge, attendees lose their edge before the day ends.</p>
+            </div>
+            <div class="prob-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2"/><line x1="5" y1="12" x2="8" y2="12" stroke-width="3"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="prob-footer">
+          <p>The modern event floor is overwhelming.</p>
+          <strong>It's time for a calm workspace.</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="built-for" class="section built-for-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Built For</span>
+        <h2>One ecosystem for everyone shaping the event experience.</h2>
+      </div>
+      <div class="built-for-visual reveal">
+        <img src="assets/event-floor.png" alt="Event Floor Panorama" class="wide-visual">
+      </div>
+      <div class="role-grid">
+        <article class="role-card reveal">
+          <span>Event Runners</span>
+          <h3>You control the event itself.</h3>
+          <p>For trade show organizers, conference teams and corporate meeting planners responsible for attendee experience and operations.</p>
+          <a href="#quote">Tradeshow and conference organizers</a>
+          <a href="#quote">Corporate event and meeting planners</a>
+        </article>
+        <article class="role-card reveal">
+          <span>Floor Participants</span>
+          <h3>You compete for attention on the floor.</h3>
+          <p>For exhibitors and sponsors who want a branded destination where real conversations can happen.</p>
+          <a href="#quote">Exhibitors</a>
+          <a href="#quote">Sponsors</a>
+        </article>
+        <article class="role-card reveal">
+          <span>Industry Partners</span>
+          <h3>You specify and procure for clients.</h3>
+          <p>For GSCs, exhibit designers, agencies, venues and convention centers adding trusted infrastructure.</p>
+          <a href="#quote">General service contractors</a>
+          <a href="#quote">Venues and convention centers</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section why-section">
+      <div class="why-layout">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Why ZenSpace</span>
+          <h2>Built from years of hands-on event-floor experience.</h2>
+          <p>Since 2017, ZenSpace has refined logistics, product details, branding, software and support through real deployments.</p>
+        </div>
+        <div class="why-list">
+          <article class="reveal">
+            <strong>Premium product for events</strong>
+            <p>Pods are soundproof, mobile and designed to look great on any event floor.</p>
+          </article>
+          <article class="reveal">
+            <strong>15+ integrated smart features</strong>
+            <p>E-glass, monitoring, connectivity, booking screens and digital branding options.</p>
+          </article>
+          <article class="reveal">
+            <strong>Full-service delivery</strong>
+            <p>Logistics, setup, live support, breakdown and reporting are handled end to end.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="partnerships" class="section partnerships-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Partnerships</span>
+        <h2>Spec-ready infrastructure for teams that build event environments.</h2>
+        <p>ZenSpace works with general service contractors, exhibit design houses, event agencies, venues and convention centers as a trusted solution that can be recommended, placed and repeated.</p>
+      </div>
+      <div class="partner-grid">
+        <article class="partner-card reveal">
+          <span>01</span>
+          <h3>General Service Contractors</h3>
+          <p>Reliable pod infrastructure that integrates cleanly into floor plans, logistics schedules and event operations.</p>
+        </article>
+        <article class="partner-card reveal">
+          <span>02</span>
+          <h3>Exhibit Design Houses</h3>
+          <p>A premium meeting asset that can become part of booth concepts, sponsor lounges and custom activations.</p>
+        </article>
+        <article class="partner-card reveal">
+          <span>03</span>
+          <h3>Venues and Convention Centers</h3>
+          <p>Flexible workspace capacity that can expand the venue offer for high-intensity events and business gatherings.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="branding" class="section branding-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Branding as Value</span>
+        <h2>Turn pods into high-impact brand touchpoints.</h2>
+        <p>Each pod adds physical and digital surfaces that can be customized for sponsor visibility, revenue generation and tailored event-floor experiences.</p>
+      </div>
+      <div class="branding-panel reveal">
+        <div class="tab-strip" role="tablist" aria-label="Branding options">
+          <button class="tab-btn active" type="button" data-tab="physical">Physical Options</button>
+          <button class="tab-btn" type="button" data-tab="digital">Digital Options</button>
+        </div>
+        <div class="tab-panel is-active" data-panel="physical">
+          <h3>Physical pod surfaces</h3>
+          <p>Use interior and exterior panels, glass and pod surfaces for sponsor graphics, event wayfinding and premium brand presence.</p>
+        </div>
+        <div class="tab-panel" data-panel="digital">
+          <h3>Digital surfaces</h3>
+          <p>Customize booking pages, room displays and software interfaces during the event for dynamic sponsor messaging.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="section results-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Real Events. Real Results.</span>
+        <h2>Measurable value on live event floors.</h2>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card reveal"><strong>250+</strong><span>Events delivered</span></article>
+        <article class="stat-card reveal"><strong>600+</strong><span>Users at IMEX Work Lounge</span></article>
+        <article class="stat-card reveal"><strong>93%+</strong><span>IMEX utilization rate</span></article>
+        <article class="stat-card reveal"><strong>120+</strong><span>Hospitality Show meetings</span></article>
+      </div>
+      <div class="case-grid">
+        <article class="case-card reveal">
+          <span>IMEX</span>
+          <h3>Over 600 users and 93%+ utilization.</h3>
+        </article>
+        <article class="case-card reveal">
+          <span>The Hospitality Show</span>
+          <h3>Over 120 meetings booked in 1.5 days.</h3>
+        </article>
+        <article class="case-card reveal">
+          <span>ILHA Inspire</span>
+          <h3>Over 55 meetings booked in 1.5 days.</h3>
+        </article>
+        <article class="case-card reveal">
+          <span>IAVM VenueConnect</span>
+          <h3>200+ users and 92%+ utilization.</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="solution-scroll" id="solutions">
+      <div class="solution-sticky">
+        <canvas id="suite-canvas" data-sequence="suite"></canvas>
+        <div class="solution-overlay" aria-hidden="true"></div>
+        <div class="solution-cards">
+          <article class="reveal">
+            <span>01</span>
+            <h3>Booking</h3>
+            <p>QR codes, branded pages, paid or free reservations and room displays.</p>
+          </article>
+          <article class="reveal">
+            <span>02</span>
+            <h3>Operations</h3>
+            <p>Dashboards, occupancy visibility, smart access and remote event support.</p>
+          </article>
+          <article class="reveal">
+            <span>03</span>
+            <h3>Reporting</h3>
+            <p>Post-event utilization, bookings, user behavior and sponsor-ready outcomes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section process-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Our Process</span>
+        <h2>Simple from planning to post-event reporting.</h2>
+      </div>
+      <div class="process-grid">
+        <article class="process-card reveal"><span>01</span><h3>Plan</h3><p>Match pod count, placement, booking rules, sponsor needs and event goals.</p></article>
+        <article class="process-card reveal"><span>02</span><h3>Deploy</h3><p>ZenSpace handles delivery, installation, setup, software and event support.</p></article>
+        <article class="process-card reveal"><span>03</span><h3>Measure</h3><p>Review bookings, utilization, usage patterns and sponsor-ready outcomes.</p></article>
+      </div>
+    </section>
+
+    <section class="section resources-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Resources</span>
+        <h2>Helpful content for event teams.</h2>
+      </div>
+      <div class="resource-grid">
+        <article class="resource-card reveal"><span>Blog</span><h3>Event Pod Rental for Trade Shows and Conferences</h3><p>How tech-enabled event pod rentals support modern event teams.</p></article>
+        <article class="resource-card reveal"><span>Product</span><h3>Smart Event Spaces Just Got Smarter</h3><p>Meet Smart E-Glass and on-demand privacy for the event floor.</p></article>
+        <article class="resource-card reveal"><span>Software</span><h3>Booking Software for Corporate Events</h3><p>Manage meeting spaces efficiently without overloading your on-site team.</p></article>
+        <article class="resource-card reveal"><span>FAQ</span><h3>Questions before the event</h3><p>Use FAQ content to answer setup, delivery, booking, branding, support and removal questions.</p></article>
+        <article class="resource-card reveal"><span>Value for Attendees</span><h3>A better on-site experience</h3><p>Give attendees a quiet place for calls, private meetings, charging and focused work without leaving the venue.</p></article>
+        <article class="resource-card reveal"><span>Design Hub</span><h3>Templates for pod branding</h3><p>Give designers and art directors the files they need to prepare physical and digital branding assets.</p></article>
+      </div>
+    </section>
+
+    <section id="quote" class="section contact-section">
+      <div class="quote-shell">
+        <div class="cta-visual-wrap reveal">
+          <div class="cta-badge">
+          <span class="dot"></span> Open the Door
+        </div>
+        <h2 class="cta-heading">Ready to bring <span class="accent-text">calm</span><br>to your <span class="accent-text">next event?</span></h2>
+          <p class="cta-subtext">Tell us about your upcoming event and we'll come back with a tailored proposal covering branded pods, booking software, logistics, and event-floor support.</p>
+        <div class="cta-metrics" aria-label="ZenSpace service highlights">
+          <span>Pods</span>
+          <span>Software</span>
+          <span>Setup</span>
+          <span>Reporting</span>
+        </div>
+        <div class="cta-buttons">
+          <a href="#quote-form" class="primary-button">Get a Quote &rarr;</a>
+          <a href="mailto:info@zenspaceevents.com" class="secondary-button ghost">Talk to the Team</a>
+        </div>
+      </div>
+
+        <div id="quote-form" class="contact-panel reveal">
+          <div class="section-heading mini-heading">
+          <span class="eyebrow">Contact Us</span>
+          <h3>Tell us what you are planning.</h3>
+        </div>
+        <form class="contact-form" novalidate>
+          <div class="form-row">
+            <label><span>Full Name</span><input name="name" type="text" autocomplete="name" required></label>
+            <label><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+          </div>
+          <fieldset>
+            <legend>What brings you here?</legend>
+            <div class="checkbox-group">
+              <label><input type="checkbox" name="interest" value="Upcoming event"> Upcoming event</label>
+              <label><input type="checkbox" name="interest" value="Sponsorship asset"> Sponsorship asset</label>
+              <label><input type="checkbox" name="interest" value="Pricing proposal"> Pricing / Proposal</label>
+              <label><input type="checkbox" name="interest" value="Unique activation"> Unique activation</label>
+              <label><input type="checkbox" name="interest" value="Keep me in the loop"> Keep me in the loop</label>
+              <label><input type="checkbox" name="interest" value="Other"> Other</label>
+            </div>
+          </fieldset>
+          <label><span>Event details</span><textarea name="details" rows="4" placeholder="Event name, dates, city, pod quantity or sponsor goals"></textarea></label>
+          <button class="primary-button" type="submit">Submit</button>
+          <p class="form-status" role="status"></p>
+        </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-card">
+      <div class="footer-body">
+        <div class="footer-brand">
+          <a href="#top"><img src="zenspace-logo.png" alt="ZenSpace" class="footer-logo-img"></a>
+          <p>On-Demand Tech Enabled Workspace.<br>Anytime. Anyplace.</p>
+          <div class="footer-social">
+            <a href="https://linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="mailto:info@zenspaceevents.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-nav-group">
+          <span class="footer-nav-label">Company</span>
+          <nav>
+            <a href="#top">Home</a>
+            <a href="#quote">Contact</a>
+            <a href="#partnerships">Partnerships</a>
+            <a href="#products">Why ZenSpace</a>
+          </nav>
+        </div>
+        <div class="footer-nav-group">
+          <span class="footer-nav-label">Products</span>
+          <nav>
+            <a href="#products">4-seater Event Pod</a>
+            <a href="#products">Booking Software</a>
+            <a href="#branding">Pod Branding</a>
+            <a href="#results">Resources</a>
+          </nav>
+        </div>
+        <div class="footer-cta-col">
+          <a href="#quote" class="footer-cta-btn">Get a Quote &#8594;</a>
+          <div class="footer-legal-links">
+            <a href="#" class="footer-legal-link">Privacy Policy</a>
+            <a href="#" class="footer-legal-link">Terms &amp; Conditions</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom-bar">
+        <span>&#169; 2026 ZenSpace Event Solutions. All Rights Reserved.</span>
+        <span>Calm. Precise. Empowering.</span>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <div class="chat-widget" role="button" aria-label="Start chat">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <span>Let's Chat!</span>
+    <span class="chat-dot"></span>
+  </div>
+
+  <script src="vendor/lenis.min.js"></script>
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
